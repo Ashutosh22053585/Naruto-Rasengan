@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>naruto</title>
+  <title>Jutsu Hand Tracker</title>
   
   <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
@@ -20,7 +20,7 @@
     .darkness {
       position: absolute; top: 0; left: 0;
       width: 100vw; height: 100vh;
-      background: rgba(10, 5, 0, 0.3);
+      background: rgba(20, 10, 5, 0.35);
       mix-blend-mode: multiply; pointer-events: none; z-index: 5;
     }
     .fx {
@@ -83,11 +83,11 @@
                 const isR = label === 'Right';
                 const idx = isR ? 1 : 0;
 
-                // --- BRIGHT BLUE SKELETON ---
+                // --- CHAKRA ORANGE SKELETON ---
                 ctx.save();
-                ctx.shadowBlur = 10;
-                ctx.shadowColor = '#00fbff';
-                drawConnectors(ctx, pts, HAND_CONNECTIONS, {color: '#00d4ff', lineWidth: 3});
+                ctx.shadowBlur = 12;
+                ctx.shadowColor = '#ff6600';
+                drawConnectors(ctx, pts, HAND_CONNECTIONS, {color: '#ff9900', lineWidth: 3});
                 drawLandmarks(ctx, pts, {color: '#ffffff', lineWidth: 1, radius: 2});
                 ctx.restore();
 
